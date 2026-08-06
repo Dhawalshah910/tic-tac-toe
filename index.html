@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="gradient-bg">
+    <div class="container">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-white mb-2">🎮 Tic-Tac-Toe</h1>
+            <p class="text-white/80">Challenge yourself in this classic game!</p>
+        </div>
+
+        <!-- Game Status -->
+        <div class="game-status" id="gameStatus">
+            <div class="text-xl font-semibold text-gray-700">
+                Current Player: <span id="currentPlayer" class="text-red-500">X</span>
+            </div>
+        </div>
+
+        <!-- Game Board -->
+        <div class="game-board mb-6" id="gameBoard">
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="flex gap-4 mb-6">
+            <button id="newGameBtn" class="btn btn-green">
+                🔄 New Game
+            </button>
+            <button id="resetStatsBtn" class="btn btn-red">
+                🗑️ Reset All
+            </button>
+        </div>
+
+        <!-- Game Statistics -->
+        <div class="stats-container">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4 text-center">📊 Game Statistics</h3>
+            <div class="stats-grid">
+                <div class="stat-item bg-red-100">
+                    <div id="xWins" class="text-2xl font-bold text-red-600">0</div>
+                    <div class="text-sm text-red-700">Player X</div>
+                </div>
+                <div class="stat-item bg-gray-100">
+                    <div id="draws" class="text-2xl font-bold text-gray-600">0</div>
+                    <div class="text-sm text-gray-700">Draws</div>
+                </div>
+                <div class="stat-item bg-blue-100">
+                    <div id="oWins" class="text-2xl font-bold text-blue-600">0</div>
+                    <div class="text-sm text-blue-700">Player O</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Game Rules -->
+        <div class="rules-container">
+            <h4 class="font-semibold mb-2">🎯 How to Play:</h4>
+            <ul class="space-y-1">
+                <li>• Players take turns placing X and O</li>
+                <li>• Get 3 in a row to win (horizontal, vertical, or diagonal)</li>
+                <li>• Click "New Game" to play again</li>
+                <li>• Click "Reset All" to clear statistics</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Confetti Container -->
+    <div id="confettiContainer" class="confetti-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
